@@ -1,0 +1,9 @@
+# SSH
+openssh-server
+openssh-client
+
+# System tools
+sudo
+curl
+wget
+net-tools

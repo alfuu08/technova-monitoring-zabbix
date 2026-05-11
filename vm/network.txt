@@ -1,0 +1,11 @@
+Hostname : srv-zabbix
+
+NIC1 (Internet / NAT)
+Interface : ens33
+IP : 192.168.16.201
+
+NIC2 (TechNova / LAN)
+Interface : ens34
+IP : 192.168.0.5
+Mask : 255.255.255.0
+Network : VMnet5
