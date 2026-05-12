@@ -2,50 +2,78 @@
 
 ## Objectif
 
-Installer les agents sur les machines supervisées.
+Installer les agents Zabbix sur les machines supervisées afin de remonter :
+
+- CPU
+- RAM
+- Load
+- Disk
+- Network
 
 ## Machines cibles
 
-- srv-smb
-- srv-ftp
-- win-client
-
-## Méthode
-
-Linux :
-Installation de zabbix-agent.
-
-Windows :
-Installation de Zabbix Agent 2.
+- srv-smb (Debian 12)
+- srv-ftp (Ubuntu Server)
+- win-client (Windows 10)
 
 ## Port utilisé
 
-10050
+10050/TCP
 
-# Agent Linux - srv-smb
+---
 
-## Machine
+# Déploiement Linux - srv-smb
 
-Nom : srv-smb
-IP : 192.168.0.2
-OS : Debian 12
+## Informations machine
+
+Nom : srv-smb  
+IP : 192.168.0.2  
+OS : Debian 12  
 
 ## Installation
 
-apt update
-apt install zabbix-agent -y
+Mise à jour des paquets :
+
+apt update 
+
+Installation de l'agent Zabbix :
+
+apt install zabbix-agent -y  
 
 ## Configuration
 
-Server=192.168.0.5
-ServerActive=192.168.0.5
-Hostname=srv-smb
+Fichier :
+
+/etc/zabbix/zabbix_agentd.conf
+
+Paramètres :
+
+Server=192.168.0.5  
+ServerActive=192.168.0.5  
+Hostname=srv-smb  
 
 ## Service
 
-systemctl enable zabbix-agent
-systemctl restart zabbix-agent
+Activation et redémarrage :
 
-## Port
+systemctl enable zabbix-agent  
+systemctl restart zabbix-agent  
 
-10050/TCP
+## Vérification
+
+Port d'écoute :
+
+ss -tulnp | grep 10050  
+
+## Intégration Zabbix
+
+Template :
+
+Linux by Zabbix agent  
+
+## Résultat
+
+- Host ajouté dans Zabbix
+- Agent détecté
+- ZBX = Vert
+- Collecte des métriques opérationnelle
