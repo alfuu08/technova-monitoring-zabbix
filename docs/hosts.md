@@ -21,7 +21,12 @@ IP : 192.168.0.1
 OS : Ubuntu Server
 Etat monitoring : Actif
 
+
 ## win-client
+
+Hostname réel : PC01
 Role : Poste client de validation
 IP : 192.168.0.3
 OS : Windows 10
+Etat monitoring : Actif
+Méthode : Zabbix Agent 2

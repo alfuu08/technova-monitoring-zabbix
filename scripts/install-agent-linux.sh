@@ -1,3 +1,4 @@
-# Installation agent Ubuntu
+#!/bin/bash
+# installation agent Ubuntu
 apt update
-apt install zabbix-agent -y
+apt install -y zabbix-agent
