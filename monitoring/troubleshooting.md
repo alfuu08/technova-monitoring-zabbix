@@ -36,3 +36,21 @@ Réutilisation du mot de passe MariaDB correct.
 ### Résultat
 
 Wizard terminé avec succès.
+
+## Incident 3 : Paquet zabbix-agent introuvable sur Ubuntu
+
+### Message
+
+E: Impossible de trouver le paquet zabbix-agent
+
+### Cause
+
+Le dépôt officiel Zabbix n'était pas configuré sur Ubuntu.
+
+### Correctif
+
+Ajout du dépôt Zabbix 7.0 compatible Ubuntu 24.04.
+
+### Résultat
+
+Installation de l'agent réussie.

@@ -12,3 +12,4 @@ zabbix-server-mysql \
 zabbix-frontend-php \
 zabbix-sql-scripts \
 zabbix-agent
+

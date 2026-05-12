@@ -77,3 +77,64 @@ Linux by Zabbix agent
 - Agent détecté
 - ZBX = Vert
 - Collecte des métriques opérationnelle
+
+# Déploiement Linux - srv-ftp
+
+## Informations machine
+
+Nom : srv-ftp  
+IP : 192.168.0.1  
+OS : Ubuntu Server  
+
+## Installation
+
+apt update  
+apt install zabbix-agent -y  
+
+## Configuration
+
+Fichier :
+
+/etc/zabbix/zabbix_agentd.conf
+
+Paramètres :
+
+Server=192.168.0.5  
+ServerActive=192.168.0.5  
+Hostname=srv-ftp  
+
+## Activation du service
+
+systemctl enable zabbix-agent  
+systemctl restart zabbix-agent  
+
+## Vérification
+
+Commande :
+
+ss -tulnp | grep 10050  
+
+## Intégration Zabbix
+
+Template :
+
+Linux by Zabbix agent  
+
+## Résultat
+
+- Host ajouté dans Zabbix
+- Agent détecté
+- ZBX = Vert
+- Collecte des métriques opérationnelle
+
+### Incident rencontré
+
+Le paquet zabbix-agent était introuvable.
+
+### Correctif appliqué
+
+Ajout du dépôt officiel Zabbix :
+
+wget https://repo.zabbix.com/...
+dpkg -i zabbix-release...
+apt update

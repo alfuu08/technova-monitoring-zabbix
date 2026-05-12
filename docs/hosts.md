@@ -4,7 +4,7 @@
 Role : Serveur de supervision
 IP : 192.168.0.5
 OS : Ubuntu Server 24.04
-
+Etat monitoring : Actif
 
 ## Machines à superviser
 
@@ -13,11 +13,13 @@ OS : Ubuntu Server 24.04
 Role : Serveur de fichiers Samba
 IP : 192.168.0.2
 OS : Debian 12
+Etat monitoring : Actif
 
 ## srv-ftp
 Role : Serveur FTP
 IP : 192.168.0.1
 OS : Ubuntu Server
+Etat monitoring : Actif
 
 ## win-client
 Role : Poste client de validation
