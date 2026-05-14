@@ -48,3 +48,60 @@ Valider les alertes automatiquement déployées par les templates Zabbix.
 ## Résultat
 
 Tous les templates remontent correctement les triggers natifs.on
+
+# Actions de notification
+
+## Action native Zabbix
+
+Action utilisée :
+
+Report problems to Zabbix administrators
+
+## Configuration
+
+Menu :
+
+Alerts → Actions → Trigger actions
+
+Etat :
+
+Activé
+
+## Opération
+
+Envoyer le message aux groupes d'utilisateurs :
+Zabbix administrators
+
+Méthode :
+
+Tous les médias
+
+## Résultat
+
+Le moteur d'alerting Zabbix est activé et prêt pour les tests de notification.
+
+# Trigger personnalisé
+
+## Objectif
+
+Créer une alerte métier personnalisée.
+
+## Hôte
+
+srv-smb
+
+## Trigger
+
+Custom: High CPU usage on srv-smb
+
+## Expression
+
+min(/srv-smb/system.cpu.util,2m)>70
+
+## Test
+
+Charge CPU simulée avec stress.
+
+## Résultat
+
+Le trigger personnalisé est remonté dans Monitoring → Problems.
