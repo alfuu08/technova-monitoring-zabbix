@@ -54,3 +54,26 @@ Ajout du dépôt Zabbix 7.0 compatible Ubuntu 24.04.
 ### Résultat
 
 Installation de l'agent réussie.
+
+
+## Incident 4 : Authentification Gmail SMTP impossible
+
+### Symptôme
+
+Le test du type de média Gmail retourne :
+
+Login denied
+
+### Cause probable
+
+Le compte Google refuse l'authentification SMTP car le mot de passe d'application n'a pas pu être généré.
+
+### Vérifications réalisées
+
+- Activation de la validation en deux étapes
+- Vérification du serveur SMTP Gmail
+- Correction de l'adresse expéditeur
+
+### Décision
+
+Reporter la configuration email et utiliser Telegram comme canal alternatif.
