@@ -47,7 +47,7 @@ Valider les alertes automatiquement déployées par les templates Zabbix.
 
 ## Résultat
 
-Tous les templates remontent correctement les triggers natifs.on
+Tous les templates remontent correctement les triggers natifs.
 
 # Actions de notification
 
